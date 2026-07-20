@@ -1,0 +1,1 @@
+Place your input basketball video files here (e.g. game_clip.avi or game_clip.mp4)

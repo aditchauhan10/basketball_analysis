@@ -1,0 +1,28 @@
+## Core computer vision
+numpy==1.26.4
+opencv-python==4.9.0.80
+Pillow==10.3.0
+
+## Data processing
+pandas==2.2.2
+
+## Machine learning — inference only (no training)
+torch==2.2.0
+ultralytics==8.3.67
+supervision==0.25.1
+
+## Vision-language model for team classification
+transformers==4.46.3
+
+## Report generation
+matplotlib==3.9.0
+jinja2==3.1.4
+
+## Enhanced CLI output
+rich==13.7.1
+
+## Optional: improves heatmap quality
+scipy==1.13.0
+
+## Model download utility (used during training only; optional at inference)
+# roboflow==1.1.51

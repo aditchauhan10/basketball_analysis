@@ -1,0 +1,4 @@
+Place your YOLO model weights here:
+  - player_detector.pt
+  - ball_detector_model.pt
+  - court_keypoint_detector.pt

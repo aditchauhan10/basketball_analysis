@@ -1,0 +1,46 @@
+## Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+## Model weights (large binary files)
+*.pt
+*.pth
+
+## Video files
+*.avi
+*.mp4
+*.mov
+*.mkv
+
+## Cached inference results
+stubs/
+*.pkl
+
+## Generated reports and heatmaps
+reports/
+
+## Log files
+logs/
+*.log
+
+## Data directories (not committed — use data/input/put_video_here.txt as placeholder)
+data/input/*.avi
+data/input/*.mp4
+data/output/
+
+## Environment
+.env
+.venv/
+venv/
+env/
+
+## IDE
+.vscode/
+.idea/
+*.swp
+
+## OS
+.DS_Store
+Thumbs.db
